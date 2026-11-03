@@ -15,7 +15,7 @@ Authorization: documentation-only branch, unchanged proposed SRS import, plannin
 
 ## In review
 
-Documentation-only PR from docs/project-foundation to main, linked by review issue #1. Human review and explicit merge approval are pending. This status describes the submitted documentation snapshot, not an implemented platform.
+[Documentation-only PR #19](https://github.com/x7rf/CORAL/pull/19) from docs/project-foundation to main, linked by [review issue #1](https://github.com/x7rf/CORAL/issues/1). Human review and explicit merge approval are pending. This status describes the submitted documentation snapshot, not an implemented platform.
 
 ## Pending and blocked
 
