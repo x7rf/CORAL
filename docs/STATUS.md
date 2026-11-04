@@ -32,4 +32,11 @@ Production build, TypeScript, ESLint and 5 Vitest tests pass. Final dependency a
 
 ## Readiness and next action
 
-Presentation frontend: built and locally exercised, ready for user review. Full SaaS MVP: incomplete and not released. All product operations shown in the UI are simulated; no real AI diagnosis, validation run or production action occurred. Submit the UI PR, report its link, then stop until the user chooses the next priority.
+Presentation frontend: built and locally exercised, ready for user review. Full SaaS MVP: incomplete and not released. All product operations shown in the UI are simulated; no real AI diagnosis, validation run or production action occurred. Implementation commits are published. Pull-request creation is temporarily blocked by GitHub server errors through both the connector and the website. No PR number has been assigned and no merge occurred. Retry the prepared comparison after GitHub recovers, then await the next user priority.
+
+## Published delivery
+
+- [Implementation commit 13bdaab](https://github.com/x7rf/CORAL/commit/13bdaabe21a431f979d987ff7dca6a14262f2ce4).
+- [Polish, tooling remediation and evidence commit 3d0f46e](https://github.com/x7rf/CORAL/commit/3d0f46eebb359360d52b88b757dc238cf11fb585).
+- [Prepared review comparison](https://github.com/x7rf/CORAL/compare/main...feat/presentation-ui?expand=1). GitHub returned internal/HTTP 500 errors when creating a PR. Rechecked open PRs: none for this branch at delivery.
+- Review issue #20 remains open for owner review; no platform phase issue was closed.
