@@ -10,7 +10,7 @@ Issue [#21](https://github.com/x7rf/CORAL/issues/21), partial P02A evidence. Thi
 | Core wrapper `clean verify` | Pass; 3 tests, zero skipped | [Build log](evidence/foundation/core-build.log); startup without database/providers, excluded transports, entrypoint close |
 | Packaged `java -jar … --spring.main.banner-mode=off` | Exit 0 within 30-second bound | [Smoke log](evidence/foundation/core-smoke.log); no service credentials or live integration |
 | Second offline clean build using same tool versions | Pass; identical executable archive hash | [Rebuild log](evidence/foundation/core-rebuild.log) and [runtime manifest](evidence/foundation/runtime-manifest.json) |
-| GitHub-hosted CI | Pending at initial publication | Must record actual run outcome separately; local pass is not remote evidence |
+| GitHub-hosted CI on implementation commit `6a4304d329d191f90fd8c863913337c24ae4c0f8` | All three jobs passed | [Run 41892338919](https://github.com/x7rf/CORAL/actions/runs/41892338919): baseline integrity, fresh frontend install/lint/tests/build/audit threshold, Linux core verify and packaged startup |
 
 Local runtime: Temurin 21.0.13+9, Maven 3.10.0, macOS ARM64. Official Adoptium archive SHA-256 was verified before extraction. Maven ZIP was checked against its official SHA-512 and its SHA-256 is pinned in the wrapper. Spring Boot 4.1.2 and Enforcer 3.6.2 resolved successfully from Maven Central. Plugin versions inherit the pinned Spring parent except explicit Enforcer/wrapper pins. Runtime library inventory is recorded without secrets or customer data.
 
@@ -24,3 +24,9 @@ Version sources: [Spring system requirements](https://docs.spring.io/spring-boot
 - COR-QLT-001/005: local checks and proposed CI cover this small package. Platform authorization, schema, retry, failure, recovery and full acceptance suites remain pending.
 
 No complete SRS requirement row is marked passed from this scaffold. No vulnerability scan or complete transitive license clearance of the Java graph has been claimed. No database/migration, tenant isolation, API/auth, real repair or release test exists yet. Those are mandatory gates before their capabilities can be enabled.
+
+## GitHub delivery evidence
+
+[Draft PR #23](https://github.com/x7rf/CORAL/pull/23) contains this foundation and targets the unchanged presentation branch ([draft PR #22](https://github.com/x7rf/CORAL/pull/22)). GitHub run 41892338919 completed all three jobs successfully on the implementation commit above. Node 24.21.0 and Temurin 21.0.13+9 were installed by pinned actions on Ubuntu 24.04. The frontend audit passed its high-severity threshold; that is not a claim of a complete Java security scan. The follow-up evidence-only commit does not change application, workflow or test code; its own check status remains visible on the PR.
+
+Main was rechecked at `22b9ecf3b0b279fb6bd6fb57f209d6739942eaf6`, still unprotected. No integration or deployment occurred.

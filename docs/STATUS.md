@@ -14,7 +14,7 @@ Updated 2026-11-04. Current checkpoint: Phase 1 partial completion and the expli
 
 - [#2](https://github.com/x7rf/CORAL/issues/2): ownership evidence prepared; scope/acceptance review remains.
 - [#3](https://github.com/x7rf/CORAL/issues/3): accepted local direction, support/repair qualification matrix and remaining decision gates documented. Not all technical decisions are closed.
-- [#21](https://github.com/x7rf/CORAL/issues/21): isolated `feat/phase1-local-foundation` branch based on unchanged presentation UI for stacked review. Local checks pass; CI and review evidence must be recorded before claiming task closure.
+- [#21](https://github.com/x7rf/CORAL/issues/21): isolated `feat/phase1-local-foundation` branch based on unchanged presentation UI for stacked review. Local checks and all three [GitHub CI jobs](https://github.com/x7rf/CORAL/actions/runs/41892338919) passed on implementation commit `6a4304d329d191f90fd8c863913337c24ae4c0f8`. [Draft PR #23](https://github.com/x7rf/CORAL/pull/23) is open for review; task integration remains blocked.
 - Least-privilege pinned CI and CODEOWNERS review routing added. Neither is enforced branch protection.
 
 ## Blocked / pending

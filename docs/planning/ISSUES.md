@@ -35,3 +35,5 @@ Phase issues contain all 49 ordered packages from the roadmap. Each package must
 - #6: full P02 remains incomplete; no persistence, migrations, durable audit or idempotent delivery yet.
 
 The next executable package after review and relevant gates is the remaining P02A foundation, followed by P02B tenant-safe persistence. Existing phase dependencies remain authoritative.
+
+Foundation review: [draft PR #23](https://github.com/x7rf/CORAL/pull/23); [successful CI run](https://github.com/x7rf/CORAL/actions/runs/41892338919). No issue is closed solely from scaffold or UI evidence.
