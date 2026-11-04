@@ -1,0 +1,274 @@
+requirement,srs_scope,primary_phase,accountable_owner,disposition,acceptance_status
+COR-ACC-001,M/P1,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ACC-002,M/P1,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ACC-003,M/P1,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ADP-001,A/P0,P05,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ADP-002,A/P0,P05,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ADP-003,A/P0,P05,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ADP-004,A/P0,P05,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ADP-005,A/P0,P05,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ADP-006,A/P0,P05,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ADP-007,A/P0,P05,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ADP-008,A/P0,P05,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ADP-009,F/P2,Future delivery; architecture review P01,x7rf,Future; embedded MVP/architecture clauses retained,Pending clause evidence
+COR-ADP-010,A/P0,P05,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-AI-001,M/P0,P09,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-AI-002,M/P0,P09,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-AI-003,M/P0,P09,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-AI-004,M/P0,P09,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-AI-005,M/P0,P09,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-AI-006,M/P0,P09,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-AI-007,M/P0,P09,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-APR-001,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-APR-002,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-APR-003,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-APR-004,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-APR-005,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-APR-006,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-APR-007,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-APR-008,F/P2,Future delivery; architecture review P01,x7rf,Future; embedded MVP/architecture clauses retained,Pending clause evidence
+COR-ARC-001,A/P0,P02,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ARC-002,A/P0,P02,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ARC-003,A/P0,P02,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ARC-004,A/P0,P02,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ARC-005,A/P0,P02,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ARC-006,A/P0,P02,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ARC-007,A/P0,P02,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ARC-008,A/P0,P02,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ARC-009,A/P0,P02,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-CAN-001,M/P0,P10,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-CAN-002,M/P0,P10,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-CAN-003,M/P0,P10,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-CAN-004,M/P0,P10,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-DASH-001,M/P1,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-DASH-002,M/P1,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-DASH-003,M/P1,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-DASH-004,M/P1,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-DAT-001,A/P0,P02,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-DAT-002,A/P0,P02,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-DEP-001,M/P0,P11,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-DEP-002,M/P0,P11,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-DEP-003,M/P0,P11,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-DEP-004,M/P0,P11,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-DEP-005,M/P0,P11,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-DIA-001,M/P1,P09,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-DIA-002,M/P1,P09,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-DIA-003,M/P1,P09,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-EXE-001,M/P0,P05,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-EXE-002,M/P0,P05,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-EXE-003,M/P0,P05,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-EXE-004,M/P0,P05,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-EXE-005,M/P0,P05,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-GOV-001,M/P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-GOV-002,M/P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-GOV-003,F/P2,Future delivery; architecture review P01,x7rf,Future; embedded MVP/architecture clauses retained,Pending clause evidence
+COR-IAM-001,M/P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-IAM-002,M/P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-IAM-003,M/P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-IAM-004,M/P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-IAM-005,M/P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-IAM-006,M/P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-IAM-007,M/P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-IAM-008,M/P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-INT-001,A/P0,P02,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-INT-002,A/P0,P02,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-INT-003,A/P0,P02,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-INT-004,A/P0,P02,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-INT-005,A/P0,P02,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-INT-006,A/P0,P02,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-MOD-001,M/P0,P09,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-MOD-002,M/P0,P09,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-MOD-003,M/P0,P09,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-MOD-004,M/P0,P09,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-MOD-005,M/P0,P09,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-MON-001,M/P1,P06,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-MON-002,M/P1,P06,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-MON-003,M/P1,P06,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-MON-004,M/P1,P06,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-MON-005,M/P1,P06,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-NOT-001,M/P1,P06,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-NOT-002,M/P1,P06,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ONB-001,M/P1,P06,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ONB-002,M/P1,P06,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ONB-003,M/P1,P06,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ONB-004,M/P1,P06,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ONB-005,M/P1,P06,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ONB-006,M/P1,P06,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ONB-007,M/P1,P06,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ONB-008,M/P1,P06,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ONB-009,M/P1,P06,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-ONB-010,F/P2,Future delivery; architecture review P01,x7rf,Future; embedded MVP/architecture clauses retained,Pending clause evidence
+COR-ONB-011,F/P2,Future delivery; architecture review P01,x7rf,Future; embedded MVP/architecture clauses retained,Pending clause evidence
+COR-OPS-001,A/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-OPS-002,A/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-OPS-003,A/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-OPS-004,A/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-OPS-005,A/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PERF-001,T/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PERF-002,T/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PERF-003,T/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PERF-004,T/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PERF-005,T/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PERF-006,T/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PERF-007,T/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PERF-008,T/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PERF-009,T/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PERF-010,T/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PERF-011,T/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PRD-001,A/P1,P01,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PRD-002,A/P1,P01,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PRD-003,A/P1,P01,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PRD-004,A/P1,P01,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PRD-005,A/P1,P01,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PRD-006,A/P1,P01,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PRD-007,A/P1,P01,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PRO-001,M/P1,P06,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PRO-002,M/P1,P06,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PRO-003,M/P1,P06,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-PRO-004,M/P1,P06,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-QLT-001,A/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-QLT-002,A/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-QLT-003,A/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-QLT-004,A/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-QLT-005,A/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-QLT-006,A/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-QLT-007,A/P1,P14,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-REC-001,M/P0,P11,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-REC-002,M/P0,P11,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-REC-003,M/P0,P11,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-REC-004,M/P0,P11,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-REC-005,M/P0,P11,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-REC-006,M/P0,P11,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-REC-007,M/P0,P11,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-REC-008,M/P0,P11,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-REP-001,M/P1,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-REP-002,M/P1,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-REP-003,M/P1,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-REP-004,M/P1,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-REP-005,M/P1,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-RET-001,M/P0,P10,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-RET-002,M/P0,P10,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-RET-003,M/P0,P10,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-RET-004,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-RET-005,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-RET-006,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-RET-007,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-RET-008,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-RET-009,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-RET-010,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-SEC-001,M/P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-SEC-002,M/P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-SEC-003,M/P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-SEC-004,M/P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-SEC-005,M/P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-SEC-006,M/P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-SET-001,M/P1,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-SET-002,M/P1,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-SET-003,M/P1,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-STA-001,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-STA-002,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-STA-003,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-STA-004,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-SUB-001,M/P1,P12,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-SUB-002,M/P1,P12,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-SUB-003,M/P1,P12,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-SUB-004,M/P1,P12,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-SUB-005,M/P1,P12,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-SUB-006,M/P1,P12,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-SUB-007,M/P1,P12,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-001,M/P1; accessibility and action safety P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-002,M/P1; accessibility and action safety P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-003,M/P1; accessibility and action safety P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-004,M/P1; accessibility and action safety P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-005,M/P1; accessibility and action safety P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-006,M/P1; accessibility and action safety P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-007,M/P1; accessibility and action safety P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-008,M/P1; accessibility and action safety P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-009,A/P1; light-theme delivery F/P2,P03,x7rf,Future; embedded MVP/architecture clauses retained,Pending clause evidence
+COR-UX-010,M/P1; accessibility and action safety P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-011,M/P1; accessibility and action safety P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-012,M/P1; accessibility and action safety P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-013,M/P1; accessibility and action safety P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-014,M/P1; accessibility and action safety P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-015,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-016,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-017,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-018,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-019,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-020,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-021,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-022,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-023,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-024,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-025,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-026,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-027,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-028,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-029,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-030,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-031,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-032,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-033,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-034,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-035,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-UX-036,M/P1; accessibility and action safety P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VAL-001,M/P0,P10,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VAL-002,M/P0,P10,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VAL-003,M/P0,P10,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VAL-004,M/P0,P10,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VAL-005,M/P0,P10,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VAL-006,M/P0,P10,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VAL-007,M/P0,P10,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VAL-008,M/P0,P10,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-001,A/P1,P07,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-002,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-003,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P05,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-004,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P05,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-005,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P05,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-006,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P05,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-007,A/P1; non-Maven discovery F/P2,P05,x7rf,Future; embedded MVP/architecture clauses retained,Pending clause evidence
+COR-VIN-008,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P07,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-009,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P07,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-010,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P07,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-011,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P07,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-012,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P07,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-013,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P07,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-014,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-015,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-016,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-017,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-018,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P07,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-019,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-020,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-021,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-022,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-023,C/P1,P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-024,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-025,F/P2,Future delivery; architecture review P01,x7rf,Future; embedded MVP/architecture clauses retained,Pending clause evidence
+COR-VIN-026,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-027,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-028,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P09,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-029,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P10,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-030,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P11,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-031,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-032,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-033,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-034,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-035,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-036,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-037,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VIN-038,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VUL-001,M/P1,P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VUL-002,M/P1,P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VUL-003,M/P1,P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VUL-004,M/P1,P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-VUL-005,M/P1,P08,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-WEB-001,M/P1,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-WEB-002,M/P1,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-WEB-003,M/P1,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-WEB-004,M/P1,P13,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-WF-001,A/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-WF-002,A/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-WF-003,A/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-WF-004,A/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
+COR-WF-005,A/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence

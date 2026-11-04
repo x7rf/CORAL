@@ -1,6 +1,6 @@
 # Development guidelines
 
-Current authorization is the frontend-only presentation milestone. Start with [agent instructions](AGENTS.md), [status](docs/STATUS.md) and [UI milestone](docs/planning/UI-MILESTONE.md). Backend and integration implementation remain deferred.
+Current authorization is the approved local foundation continuation. Start with [agent instructions](AGENTS.md), [status](docs/STATUS.md) and [owner decisions](docs/planning/CONTINUATION.md). The presentation UI is reused unchanged. Integration is deferred until repository protection is available. See [core instructions](backend/README.md) for the bounded local build.
 
 From `frontend/`, run `npm ci`, `npm run dev`, `npm run build`, `npm run lint` and `npm test`. Use Node 22.13+ or Node 24+; Node 24.21.0 was verified. See [frontend README](frontend/README.md) for production-preview rehearsal. Do not treat mock UI check results as executed engineering tests.
 
@@ -8,7 +8,7 @@ From `frontend/`, run `npm ci`, `npm run dev`, `npm run build`, `npm run lint` a
 
 Use docs/<topic>, feat/<issue>-<topic>, fix/<issue>-<topic> or test/<issue>-<topic>. Inspect main and existing changes first. Each implementation issue must name requirement IDs, clause-level acceptance, dependencies and relevant decisions. Work only when authorization and prerequisites are satisfied. Preserve the original README and unrelated files unless a task specifically warrants a reviewed change.
 
-Commit cohesive changes with descriptive messages. Push only the task branch. PRs target main and include summary, issue, requirements, implementation/design details, validation evidence, risks and limitations. Use references rather than closing keywords when a PR only partially satisfies an issue. Human approval is required before merge; the agent must wait for review. Production requires a separate explicit approval.
+Commit cohesive changes with descriptive messages. Push only the task branch. PRs target main, or a documented dependency branch for isolated stacked review, and include summary, issue, requirements, implementation/design details, validation evidence, risks and limitations. Use references rather than closing keywords when a PR only partially satisfies an issue. Human approval is required before merge; the agent must wait for review. Production requires a separate explicit approval.
 
 ## Quality and compatibility
 

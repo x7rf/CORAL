@@ -1,6 +1,6 @@
 # Proposed architecture
 
-Status: proposed; no application is implemented. This document derives from SRS sections 15–20 and the reviewed roadmap. It does not finalize DEC-01–15 or authorize paid services/security changes. See [ADRs](adr/README.md).
+Status: local modular-core direction accepted; detailed production design remains proposed. The UI exists on its presentation branch; the local bootstrap does not implement platform services. This document derives from SRS sections 15–20 and the reviewed roadmap. It does not finalize DEC-01–15 or authorize paid services/security changes. See [ADRs](adr/README.md).
 
 ## System and trust boundaries
 
@@ -37,7 +37,7 @@ Customer request handling has no synchronous dependency on Coral. The intelligen
 
 ## Frontend
 
-React/TypeScript is proposed, with reusable tokens/components and project/account navigation. Feature views follow backend state; incident, candidate, deployment and recovery are separate. Initial design is dark-first, Inter/JetBrains Mono, prescribed palette with reviewed accessible variants. Live updates preserve user context, explicit staleness and non-color status cues. Frontend checks improve usability but never replace server authorization. API transport for updates is a later implementation detail.
+React/TypeScript is implemented for the presentation UI, with reusable tokens/components and project/account navigation. Feature views follow backend state; incident, candidate, deployment and recovery are separate. Initial design is dark-first, Inter/JetBrains Mono, prescribed palette with reviewed accessible variants. Live updates preserve user context, explicit staleness and non-color status cues. Frontend checks improve usability but never replace server authorization. API transport for updates is a later implementation detail.
 
 ## Data model
 
@@ -69,6 +69,6 @@ Java/Maven discovery executes in isolation and generates versioned CycloneDX inv
 
 ## Deployment and testing
 
-Propose reproducible OCI images and local Compose; managed services only after approved provider/cost/region decisions. Separate core, inference, restricted execution and privileged deployment operational boundaries. Choose scheduler/isolation after DEC-10 evaluation; do not assume Kubernetes is mandatory. Infrastructure definitions, staged migrations, backups/restoration and environment-specific configuration are required before release. No deployment or provisioning is authorized in this documentation PR.
+Propose reproducible OCI images and local Compose; managed services only after approved provider/cost/region decisions. Separate core, inference, restricted execution and privileged deployment operational boundaries. Choose scheduler/isolation after DEC-10 evaluation; do not assume Kubernetes is mandatory. Infrastructure definitions, staged migrations, backups/restoration and environment-specific configuration are required before release. No deployment or provisioning is authorized by the local foundation package.
 
-Use contract/authorization, workflow crash/replay, worker abuse, matching boundaries, provider failure, AI injection/schema, candidate validation, E2E release/recovery, accessibility and measured capacity/restore testing. See [acceptance plan](../testing/ACCEPTANCE.md). CI commands are established only when real build tools exist. All current product-test outcomes are not run.
+Use contract/authorization, workflow crash/replay, worker abuse, matching boundaries, provider failure, AI injection/schema, candidate validation, E2E release/recovery, accessibility and measured capacity/restore testing. See [acceptance plan](../testing/ACCEPTANCE.md). Current checks cover the UI and local bootstrap only; see the status and foundation evidence. Platform acceptance checks remain unexecuted.

@@ -1,6 +1,6 @@
 # Requirements traceability matrix
 
-> Presentation implementation evidence is maintained separately in [UI traceability](UI-TRACEABILITY.md). Baseline rows below remain planning records; no backend or full SRS acceptance is implied.
+> Presentation implementation evidence is maintained separately in [UI traceability](UI-TRACEABILITY.md). Baseline rows below remain planning records; no full SRS acceptance is implied. Accountable owners and unchanged dispositions are in [OWNERSHIP.csv](OWNERSHIP.csv). The bounded core bootstrap provides partial evidence for ARC-001/002/003/007 and QLT-001/005 only; see [foundation validation](../testing/FOUNDATION-VALIDATION.md).
 
 Source: [unchanged SRS](Coral-SRS-v1.0.md). One row for each of 273 IDs, including the 11 PERF targets. Scope and CAT families are transcribed from SRS section 3.1 with individual bracket overrides. Short CAT numbers inherit the CAT prefix. Family acceptance groups are deliberately broad and do not imply every group is exercised in the primary phase.
 

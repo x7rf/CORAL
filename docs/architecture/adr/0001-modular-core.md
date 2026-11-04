@@ -1,16 +1,16 @@
 # ADR-0001 — Modular core and explicit trust boundaries
 
 Date: 2026-11-03 (Asia/Riyadh).
-Status: Proposed.
+Status: Accepted for the local foundation direction only (2026-11-04, x7rf).
 Requirements: COR-ARC-001–009; COR-PRD-006/007; COR-QLT-001/002.
 
 ## Context
 
 The SRS requires independent responsibility and hostile-code boundaries but rejects unjustified infrastructure expansion.
 
-## Proposed decision
+## Decision
 
-Propose a modular Java/Spring core with separate workflow, AI, untrusted execution and privileged deployment boundaries. Use Python for specialized AI, PostgreSQL and controlled object storage. Initial contracts are customer-language-independent.
+Use a modular Java/Spring core with separate workflow, AI, untrusted execution and privileged deployment boundaries. Use Python for specialized AI, PostgreSQL and controlled object storage. Initial contracts are customer-language-independent.
 
 ## Alternatives considered
 
@@ -23,4 +23,4 @@ Independent scaling and deployment are possible where justified; versioned contr
 ## Approval and unresolved details
 
 DEC-01/02/05/10; exact versions, infrastructure, cost and region remain open.
-No scope change is authorized. Record reviewer, date and linked approval before marking Accepted. If superseded, preserve history and link the replacement.
+Approval evidence: [owner decision record](../../planning/CONTINUATION.md). The owner approved Java 21/Spring Boot, later PostgreSQL and separate trust boundaries. Python/provider/infrastructure details remain unqualified; this acceptance does not approve all other ADRs, customer processing or production activation. No scope change is authorized. Preserve history if superseded.
