@@ -1,0 +1,28 @@
+# CORAL local core foundation
+
+Issue [#21](https://github.com/x7rf/CORAL/issues/21), a bounded portion of P02A. This executable verifies the Spring application wiring and then closes. It has **no HTTP interface, persistence, authentication, tenant data, repair execution or provider integration**. Do not connect the presentation UI to it or advertise a working backend.
+
+## Local verification
+
+Install Temurin **21.0.13+9** and set `JAVA_HOME` to that installation. The Maven wrapper selects **3.10.0** with a pinned distribution checksum. From `backend/`:
+
+```sh
+sh mvnw --batch-mode --no-transfer-progress clean verify
+java -jar target/coral-core-0.1.0-SNAPSHOT.jar --spring.main.banner-mode=off
+```
+
+The first run needs Maven Central access. A disconnected or failed dependency download is a failed check, not a pass. Windows wrapper is included but Windows execution is not yet verified. macOS ARM64 is the initial local test platform; Linux is separately checked in GitHub Actions.
+
+Spring Boot **4.1.2** pins its dependency/plugin platform. Maven Enforcer **3.6.2** checks the selected Java/Maven lines and forbids web, database and workflow dependencies in this task. Adding them later requires a focused issue with security gates and tests; the restriction is deliberately temporary, not a permanent architecture limitation. The exact Java patch is pinned in CI; local Enforcer requires major version 21 and local evidence records the patch.
+
+## Boundaries and dependency rationale
+
+`com.coral.core` is the composition root. Add real domain modules when their tasks supply behavior; empty service scaffolds would provide no evidence. The existing frontend is a separate build. Workflow, Python AI, untrusted customer builds and privileged deployment remain separate trust boundaries. No dependencies on those runtimes or SDKs are introduced here. PostgreSQL is an accepted future persistence direction, not an initialized database.
+
+Spring Boot starter supplies configuration/lifecycle; the test starter supplies JUnit and AssertJ/context testing; Enforcer guards compatibility and accidental activation. They use Apache-licensed Spring/Maven/JUnit ecosystem components (JUnit EPL-2.0; inspect transitive licenses before distribution). Temurin uses GPLv2 with Classpath Exception. A dependency vulnerability/complete license review remains required before any release; successful compilation is not security qualification.
+
+Version changes must update the parent/wrapper/CI pins together, rerun clean build, startup and dependency-boundary tests, and document migration/compatibility. Core versions do not establish customer adapter support.
+
+## Next package
+
+Review the owner/architecture record and satisfy integration protection first. Complete P02A operational module/configuration conventions, then P02B schemas/migrations and tenant-isolation tests before exposing APIs. P02C supplies durable audit/delivery and service authentication. No security, identity or authorization policy is bypassed by this non-networked bootstrap.

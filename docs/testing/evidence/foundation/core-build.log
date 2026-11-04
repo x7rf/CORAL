@@ -1,0 +1,61 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24366 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.coral:coral-core >------------------------
+[INFO] Building CORAL local core foundation 0.1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ coral-core ---
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (local-foundation-boundaries) @ coral-core ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[INFO] Rule 1: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] Rule 2: org.apache.maven.enforcer.rules.dependency.BannedDependencies passed
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ coral-core ---
+[INFO] skip non existing resourceDirectory <repo>/backend/src/main/resources
+[INFO] skip non existing resourceDirectory <repo>/backend/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ coral-core ---
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 1 source file with javac [debug parameters release 21] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ coral-core ---
+[INFO] skip non existing resourceDirectory <repo>/backend/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ coral-core ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 21] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ coral-core ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.coral.core.CoralCoreApplicationTests
+2026-11-04T21:54:03.070+03:00  INFO 12481 --- [           main] com.coral.core.CoralCoreApplication      : Starting CoralCoreApplication using Java 21.0.13 with PID 12481 (started by <local-user> in <repo>/backend)
+2026-11-04T21:54:03.077+03:00  INFO 12481 --- [           main] com.coral.core.CoralCoreApplication      : No active profile set, falling back to 1 default profile: "default"
+2026-11-04T21:54:03.554+03:00  INFO 12481 --- [           main] com.coral.core.CoralCoreApplication      : Started CoralCoreApplication in 0.922 seconds (process running for 2.35)
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.262 s -- in com.coral.core.CoralCoreApplicationTests
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ coral-core ---
+[INFO] Building jar: <repo>/backend/target/coral-core-0.1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:4.1.2:repackage (repackage) @ coral-core ---
+[INFO] Loaded 50 auto-discovered prefixes for remote repository ow2-snapshot (prefixes-ow2-snapshot.txt)
+[INFO] Replacing main artifact <repo>/backend/target/coral-core-0.1.0-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to <repo>/backend/target/coral-core-0.1.0-SNAPSHOT.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  57.785 s
+[INFO] Finished at: 2026-11-04T21:54:18+03:00
+[INFO] ------------------------------------------------------------------------

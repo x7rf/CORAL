@@ -24,3 +24,16 @@ All issues are open. #1 is in review on submission; others are pending or blocke
 | [#18](https://github.com/x7rf/CORAL/issues/18) | [P14] Integrated qualification and pilot | [#5](https://github.com/x7rf/CORAL/issues/5), [#6](https://github.com/x7rf/CORAL/issues/6), [#7](https://github.com/x7rf/CORAL/issues/7), [#8](https://github.com/x7rf/CORAL/issues/8), [#9](https://github.com/x7rf/CORAL/issues/9), [#10](https://github.com/x7rf/CORAL/issues/10), [#11](https://github.com/x7rf/CORAL/issues/11), [#12](https://github.com/x7rf/CORAL/issues/12), [#13](https://github.com/x7rf/CORAL/issues/13), [#14](https://github.com/x7rf/CORAL/issues/14), [#15](https://github.com/x7rf/CORAL/issues/15), [#16](https://github.com/x7rf/CORAL/issues/16), [#17](https://github.com/x7rf/CORAL/issues/17) | Pending / blocked |
 
 Phase issues contain all 49 ordered packages from the roadmap. Each package must be split further if its scope, validation or observed usage cannot fit its window. No application task is ready merely because its issue exists. Before implementation, record approved decision evidence and task-level acceptance; then update this index and status as work actually changes.
+
+## Continuation tasks (2026-11-04)
+
+- #2/#3: ownership and gate-specific decision/support records; open until reviewed closure evidence exists.
+- #4: private-repository integration blocked until effective protection is available (owner choice).
+- #5: Phase 1 remains partial; do not close from a local scaffold.
+- [#20](https://github.com/x7rf/CORAL/issues/20): existing presentation UI; [draft PR #22](https://github.com/x7rf/CORAL/pull/22) is now open.
+- [#21](https://github.com/x7rf/CORAL/issues/21): isolated P02A.1 local bootstrap, requirement-integrity checks and CI. Depends on approved local architecture; integration still depends on #4/#5 and review.
+- #6: full P02 remains incomplete; no persistence, migrations, durable audit or idempotent delivery yet.
+
+The next executable package after review and relevant gates is the remaining P02A foundation, followed by P02B tenant-safe persistence. Existing phase dependencies remain authoritative.
+
+Foundation review: [draft PR #23](https://github.com/x7rf/CORAL/pull/23); [successful CI run](https://github.com/x7rf/CORAL/actions/runs/41892338919). No issue is closed solely from scaffold or UI evidence.

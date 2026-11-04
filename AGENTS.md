@@ -2,7 +2,7 @@
 
 ## Current authorization
 
-The user explicitly authorized the UI-first presentation milestone on 4 November 2026. Frontend implementation, local fixtures, tests, documentation, branch commits and a review PR are authorized. Preserve the SRS unchanged. Do not begin backend, AI, persistence, production integration or deployment work. Stop after the UI delivery report and wait for the user's next priority. The UI instruction supersedes the earlier documentation-only restriction; see docs/planning/UI-MILESTONE.md and docs/STATUS.md.
+The user authorized continuation on 4 November 2026 and explicitly approved the local Java 21/Spring Boot foundation direction. Read docs/planning/CONTINUATION.md. Preserve and reuse the UI; follow the 14-phase roadmap. x7rf owns product acceptance and human PR/release review. Keep the repository private and defer integration until branch protection is available. Isolated branch implementation/tests and review PRs may continue; no main pushes, merges or deployment. Provider, cost, processing and production decisions remain gated.
 
 ## Read before work
 
@@ -14,7 +14,7 @@ The proposed product baseline is docs/requirements/Coral-SRS-v1.0.md. Preserve i
 
 ## Task workflow
 
-Select an authorized issue whose dependencies are met. Create a dedicated branch from inspected main; preserve unrelated changes. Link requirements and acceptance clauses. Make the smallest cohesive change, update relevant tests/docs/traceability/status, execute meaningful checks, fix failures, commit and push the task branch, and open an issue-linked PR. Never disable tests to obtain a pass. Never claim code exists or checks passed without evidence. Do not auto-close an unfinished phase from one partial task PR.
+Select an authorized issue whose dependencies are met. Create a dedicated branch from inspected main (or a documented reviewed dependency branch for a stacked PR); preserve unrelated changes. Link requirements and acceptance clauses. Make the smallest cohesive change, update relevant tests/docs/traceability/status, execute meaningful checks, fix failures, commit and push the task branch, and open an issue-linked PR. Never disable tests to obtain a pass. Never claim code exists or checks passed without evidence. Do not auto-close an unfinished phase from one partial task PR.
 
 ## Engineering constraints
 
@@ -26,4 +26,4 @@ Use roadmap packages as estimates, not guaranteed quota measurements. Account fo
 
 ## Reporting
 
-Maintain docs/STATUS.md and issue states with completed/in-progress/pending/blocked/failed, actual tests, open PRs, unresolved decisions and MVP readiness. Keep design, implemented, verified and released distinct. Continue independent authorized tasks when one dependency is blocked. Stop after submitting the presentation UI delivery report; await the next development priority.
+Maintain docs/STATUS.md and issue states with completed/in-progress/pending/blocked/failed, actual tests, open PRs, unresolved decisions and MVP readiness. Keep design, implemented, verified and released distinct. Continue independent authorized tasks when one dependency is blocked. Report a stable task checkpoint, remaining gates and next executable task.
