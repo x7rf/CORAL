@@ -1,0 +1,13 @@
+
+> coral-presentation@0.1.0 test
+> vitest run
+
+
+ RUN  v5.1.0 <checkout>/frontend
+
+
+ Test Files  1 passed (1)
+      Tests  5 passed (5)
+   Start at  14:15:08
+   Duration  95ms (transform 66%, import 18%, tests 9%, worker 7%)
+

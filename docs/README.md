@@ -1,5 +1,7 @@
 # CORAL documentation
 
+> Current work: [UI presentation milestone](planning/UI-MILESTONE.md), [frontend](../frontend/README.md), [UI validation](testing/UI-VALIDATION.md), [UI traceability](requirements/UI-TRACEABILITY.md), and [ADR 0007](architecture/adr/0007-presentation-frontend.md).
+
 Status: documentation foundation under review. No application is implemented.
 
 - [Proposed requirements baseline](requirements/Coral-SRS-v1.0.md)

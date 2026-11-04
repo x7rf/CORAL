@@ -602,6 +602,7 @@ pre {
   align-items: center;
 }
 .table-wrap {
+  position: relative;
   overflow: auto;
 }
 table {

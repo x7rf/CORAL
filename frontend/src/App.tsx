@@ -95,7 +95,7 @@ export default function App() {
     return () => window.removeEventListener("hashchange", h);
   }, []);
   useEffect(() => {
-    document.title = `${page === "home" ? "Intelligence that heals software" : nav.find((n) => n[0] === page)?.[1] || "Investigation"} · CORAL`;
+    document.title = `${page === "home" ? "Intelligence that heals software" : nav.find((n) => n[0] === page)?.[1] || ({ signin: "Sign in", privacy: "Privacy", terms: "Terms", support: "Support", project: "Project detail", incident: "Incident detail", onboarding: "Project onboarding" } as Record<string, string>)[page] || "CORAL"} · CORAL`;
   }, [page]);
   useEffect(() => {
     if (toast) {
@@ -182,6 +182,11 @@ export default function App() {
         </thead>
         <tbody>
           {filterIncidents(query, severity)
+            .filter(
+              (i) =>
+                !small ||
+                (i.id === "INC-1042" ? flow.status : i.status) !== "Resolved",
+            )
             .filter(
               (i) =>
                 env === "All environments" ||

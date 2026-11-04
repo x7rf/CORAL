@@ -1,5 +1,7 @@
 # Requirements traceability matrix
 
+> Presentation implementation evidence is maintained separately in [UI traceability](UI-TRACEABILITY.md). Baseline rows below remain planning records; no backend or full SRS acceptance is implied.
+
 Source: [unchanged SRS](Coral-SRS-v1.0.md). One row for each of 273 IDs, including the 11 PERF targets. Scope and CAT families are transcribed from SRS section 3.1 with individual bracket overrides. Short CAT numbers inherit the CAT prefix. Family acceptance groups are deliberately broad and do not imply every group is exercised in the primary phase.
 
 The primary phase/issue owns delivery coordination; cross-cutting work and final integration remain required. Future-only rows link an architecture tracking issue, not an authorization to implement future features. Mixed A/F or M/F clauses must be assessed separately: an architecture fixture cannot establish a real second adapter, and theme readiness cannot establish delivered light theme. COR-APR-008, COR-VIN-008 and COR-UX-009 are examples. P14 consolidates evidence for all applicable clauses.

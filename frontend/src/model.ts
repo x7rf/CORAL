@@ -123,8 +123,8 @@ export function transition(f: Flow, a: Action): Flow {
     ].includes(f.status)
   )
     return f;
-  let stage = f.stage,
-    status = f.status;
+  let stage = f.stage;
+  let status: string;
   if (a === "reject") status = "Rejected";
   else if (a === "changes") status = "Changes requested";
   else if (a === "fail") {

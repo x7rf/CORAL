@@ -1,5 +1,7 @@
 # Fourteen-phase development roadmap
 
+> Current priority: the user-authorized [UI-first presentation milestone](UI-MILESTONE.md) runs ahead of the original platform phases. Preserve these 14 phases and their dependencies; no backend phase is marked complete by the frontend demo.
+
 Status: proposed execution plan; documentation-only work is currently authorized. Phase approval does not waive individual decision gates. No phase is implemented.
 
 ## Usage planning
