@@ -13,6 +13,12 @@ java -jar target/coral-core-0.1.0-SNAPSHOT.jar --spring.main.banner-mode=off
 
 The first run needs Maven Central access. A disconnected or failed dependency download is a failed check, not a pass. Windows wrapper is included but Windows execution is not yet verified. macOS ARM64 is the initial local test platform; Linux is separately checked in GitHub Actions.
 
+## Local startup boundary (P02A.2)
+
+`com.coral.core.bootstrap` owns the local startup mode. Without settings, or with `--coral.runtime.mode=local --spring.profiles.active=local`, the executable validates wiring and exits. Any other runtime mode or active profile fails startup with a generic error that does not echo the supplied mode. This is a safety boundary for the current bootstrap, not production authorization or a substitute for tenant security. Neither a production profile nor a provider is configured in this package. The existing exclusion of HTTP/database/workflow dependencies remains enforced by Maven and tested at runtime.
+
+Run `java -jar target/coral-core-0.1.0-SNAPSHOT.jar --coral.runtime.mode=production` to observe a nonzero exit; never treat that as a deployable production service. For the positive smoke test, use the command above with the default local mode. Change this boundary only in a focused later-phase task that provides real identity, tenant authorization, deployment and security qualification.
+
 Spring Boot **4.1.2** pins its dependency/plugin platform. Maven Enforcer **3.6.2** checks the selected Java/Maven lines and forbids web, database and workflow dependencies in this task. Adding them later requires a focused issue with security gates and tests; the restriction is deliberately temporary, not a permanent architecture limitation. The exact Java patch is pinned in CI; local Enforcer requires major version 21 and local evidence records the patch.
 
 ## Boundaries and dependency rationale
