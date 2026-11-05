@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GreenBank</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0B1220;--bg2:#111C2E;--card:#131E30;--acc:#00A884;--acc2:#00B894;--tx:#F5F7FA;--tx2:#A0AEC0;--bd:#243247;--red:#F26B6B;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:#070C16;color:var(--tx);font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:flex;justify-content:center;align-items:center}
+#app{width:100%;max-width:400px;height:100%;max-height:820px;background:var(--bg);display:flex;flex-direction:column;position:relative;overflow:hidden}
+@media(min-width:520px){#app{border:1px solid var(--bd);border-radius:32px;height:min(820px,96%)}}
+main{flex:1;overflow-y:auto;padding:20px 18px 24px}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible,input:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
+h1{font-size:22px;font-weight:700;letter-spacing:-.01em}
+h2{font-size:15px;font-weight:600}
+.sub{color:var(--tx2);font-size:13px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:16px}
+.btn{width:100%;height:50px;border-radius:14px;background:var(--acc);color:#fff;font-weight:700;font-size:15px}
+.btn:active{background:var(--acc2)}
+.btn.ghost{background:transparent;border:1px solid var(--bd);color:var(--tx)}
+.btn.danger{background:transparent;border:1px solid var(--red);color:var(--red)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.gap>*+*{margin-top:14px}
+label{display:block;font-size:13px;color:var(--tx2);margin-bottom:6px;font-weight:500}
+.inp{width:100%;height:48px;border-radius:12px;background:var(--bg2);border:1px solid var(--bd);color:var(--tx);padding:0 14px;font:inherit;font-size:15px}
+.inp.bad{border-color:var(--red)}
+.err{color:var(--red);font-size:12.5px;margin-top:6px;min-height:0}
+.pw{position:relative}.pw button{position:absolute;right:6px;top:4px;height:40px;padding:0 10px;color:var(--tx2);font-size:13px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px}
+.mark{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--acc),var(--acc2));display:grid;place-items:center}
+.bal{background:linear-gradient(160deg,#16304a 0%,var(--card) 60%);border:1px solid var(--bd);border-radius:22px;padding:20px}
+.big{font-size:32px;font-weight:800;letter-spacing:-.02em;margin:6px 0 2px}
+.big small{font-size:15px;font-weight:600;color:var(--tx2);margin-left:6px}
+.tx{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--bd)}
+.tx:last-child{border:0}
+.ic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:none;background:rgba(0,168,132,.14);color:var(--acc2)}
+.ic.out{background:rgba(160,174,192,.12);color:var(--tx2)}
+.tx .m{flex:1;min-width:0}.tx .m b{display:block;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tx .m span{font-size:12px;color:var(--tx2)}
+.amt{font-weight:700;font-size:14px;text-align:right}.amt.in{color:var(--acc2)}.amt.out{color:var(--red)}
+.amt small{display:block;font-size:11px;font-weight:500;color:var(--tx2)}
+.link{color:var(--acc2);font-size:13px;font-weight:600}
+nav{display:flex;border-top:1px solid var(--bd);background:var(--bg2);padding:8px 6px 10px}
+nav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;color:var(--tx2);padding:6px 0;font-weight:500}
+nav button.on{color:var(--acc2)}
+.kv{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--bd);font-size:14px}
+.kv:last-child{border:0}.kv span:first-child{color:var(--tx2)}.kv span:last-child{font-weight:600;text-align:right;word-break:break-all}
+.back{color:var(--tx2);font-size:13px;display:inline-flex;align-items:center;gap:4px;margin-bottom:14px}
+.modal{position:absolute;inset:0;background:rgba(5,9,16,.72);display:grid;place-items:center;padding:24px;z-index:5}
+.modal .card{width:100%;background:var(--bg2)}
+.res{text-align:center;padding-top:30px}
+.res .big-ic{width:76px;height:76px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center}
+.ok{background:rgba(0,184,148,.16);color:var(--acc2)}.no{background:rgba(242,107,107,.14);color:var(--red)}
+.hint{font-size:12px;color:var(--tx2);background:var(--bg2);border:1px dashed var(--bd);border-radius:12px;padding:10px 12px;line-height:1.5}
+.tabs{display:flex;gap:8px;margin-bottom:6px}
+.av{width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));display:grid;place-items:center;font-size:26px;font-weight:800;margin:0 auto 12px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+const I={
+home:'<path d="M3 11l9-8 9 8v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/>',
+acc:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18"/>',
+tx:'<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>',
+tr:'<path d="M4 8h14l-4-4M20 16H6l4 4"/>',
+me:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>',
+in:'<path d="M7 17L17 7M17 7H8M17 7v9"/>',
+out:'<path d="M17 7L7 17M7 17h9M7 17V8"/>',
+ok:'<path d="M5 12l5 5 9-10"/>',
+x:'<path d="M6 6l12 12M18 6L6 18"/>',
+eye:'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+eyeoff:'<path d="M3 3l18 18M10.6 5.1A9.7 9.7 0 0112 5c6 0 10 7 10 7a17 17 0 01-3.2 3.9M6.6 6.6A17 17 0 002 12s4 7 10 7c1.6 0 3-.4 4.3-1M9.9 9.9a3 3 0 004.2 4.2"/>',
+back:'<path d="M15 5l-7 7 7 7"/>',
+lock:'<path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>'
+};
+const ic=(n,s=22)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n]}</svg>`;
+
+const CUST={name:'Faisal Al-Harbi',user:'customer01',pass:'Green@123',acct:'SA44 2000 0001 2345 6789 1234',type:'Current Account',id:'1087654321',email:'faisal.alharbi@example.com',phone:'+966 50 123 4567',city:'Riyadh, Saudi Arabia',since:'March 2019'};
+const KNOWN={'SA0380000000608010167519':'Noura Al-Qahtani','SA5580000000123456789012':'Khalid Al-Otaibi','SA1220000001987654321098':'Sara Al-Dosari'};
+const S={view:'login',tab:'home',logged:false,show:true,bal:18450.75,modal:false,tx:[
+{d:'Salary – Al Rajhi Co.',dt:'2 Nov 2026',a:12500,t:'Credit',s:'Completed',in:1},
+{d:'Transfer to Khalid Al-Otaibi',dt:'30 Oct 2026',a:1200,t:'Debit',s:'Completed'},
+{d:'Transfer from Noura Al-Qahtani',dt:'27 Oct 2026',a:850,t:'Credit',s:'Completed',in:1},
+{d:'Transfer to Sara Al-Dosari',dt:'22 Oct 2026',a:430.5,t:'Debit',s:'Completed'},
+{d:'Transfer from Omar Al-Zahrani',dt:'18 Oct 2026',a:2000,t:'Credit',s:'Completed',in:1},
+{d:'Transfer to Khalid Al-Otaibi',dt:'9 Oct 2026',a:300,t:'Debit',s:'Completed'}],
+f:{acct:'',amt:'',desc:''},errs:{},res:null,lerr:''};
+const $=s=>document.querySelector(s);
+const sar=n=>n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const last4=a=>'•••• '+a.replace(/\s/g,'').slice(-4);
+
+function txItem(t){return `<div class="tx"><div class="ic ${t.in?'':'out'}">${ic(t.in?'in':'out',18)}</div><div class="m"><b>${esc(t.d)}</b><span>${t.dt} · ${t.t}</span></div><div class="amt ${t.in?'in':'out'}">${t.in?'+':'−'}${sar(t.a)}<small>${t.s}</small></div></div>`}
+
+function login(){return `<main class="gap" style="display:flex;flex-direction:column;justify-content:center">
+<div style="text-align:center;margin-bottom:10px"><div class="logo" style="justify-content:center"><div class="mark">${ic('lock',20)}</div>GreenBank</div>
+<h1 style="margin-top:28px">Welcome back</h1><p class="sub" style="margin-top:6px">Log in to your customer account</p></div>
+<div><label for="u">Customer ID or username</label><input id="u" class="inp ${S.lerr?'bad':''}" autocomplete="off" placeholder="Enter your username"></div>
+<div><label for="p">Password</label><div class="pw"><input id="p" type="password" class="inp ${S.lerr?'bad':''}" placeholder="Enter your password"><button id="sp" type="button">Show</button></div>
+<div class="err" role="alert">${S.lerr}</div></div>
+<button class="btn" id="go">Log in</button>
+<div class="hint">Demo login<br>Username: <b>customer01</b> · Password: <b>Green@123</b></div></main>`}
+
+function home(){return `<main class="gap">
+<div class="row"><div><p class="sub">Good morning,</p><h1>${CUST.name}</h1></div><div class="mark" style="width:40px;height:40px;border-radius:50%;font-weight:800;font-size:14px">FH</div></div>
+<div class="bal"><div class="row"><span class="sub">Available balance</span><button id="eye" aria-label="${S.show?'Hide':'Show'} balance" style="color:var(--tx2)">${ic(S.show?'eye':'eyeoff',20)}</button></div>
+<div class="big">${S.show?sar(S.bal):'••••••'}<small>SAR</small></div>
+<div class="sub" style="margin-top:10px">Account ${CUST.acct}</div>
+<button class="btn" data-go="transfer" style="margin-top:16px;display:flex;align-items:center;justify-content:center;gap:8px">${ic('tr',18)}Transfer money</button></div>
+<div class="row" style="gap:10px"><button class="card" data-go="accounts" style="flex:1;text-align:left"><span class="ic" style="margin-bottom:8px">${ic('acc',18)}</span><h2>Account information</h2></button>
+<button class="card" data-go="transactions" style="flex:1;text-align:left"><span class="ic" style="margin-bottom:8px">${ic('tx',18)}</span><h2>Transaction history</h2></button></div>
+<div class="card"><div class="row"><h2>Recent transactions</h2><button class="link" data-go="transactions">View all</button></div>${S.tx.slice(0,4).map(txItem).join('')}</div></main>`}
+
+function accounts(){return `<main class="gap"><h1>Account information</h1>
+<div class="bal"><span class="sub">${CUST.type}</span><div class="big">${sar(S.bal)}<small>SAR</small></div><div class="sub">${CUST.acct}</div></div>
+<div class="card"><div class="kv"><span>Account holder</span><span>${CUST.name}</span></div><div class="kv"><span>Account number</span><span>${CUST.acct}</span></div><div class="kv"><span>Account type</span><span>${CUST.type}</span></div><div class="kv"><span>Currency</span><span>SAR</span></div><div class="kv"><span>Available balance</span><span>SAR ${sar(S.bal)}</span></div><div class="kv"><span>Status</span><span style="color:var(--acc2)">Active</span></div></div>
+<button class="btn ghost" data-go="home">Back to home</button></main>`}
+
+function transactions(){return `<main><h1 style="margin-bottom:12px">Transaction history</h1><div class="card" style="padding:4px 16px">${S.tx.map(txItem).join('')}</div></main>`}
+
+function transfer(){
+const f=S.f,e=S.errs;
+if(S.view==='confirm')return `<main class="gap"><button class="back" id="bk">${ic('back',16)}Edit details</button><h1>Confirm transfer</h1><p class="sub">Check the details below before you confirm.</p>
+<div class="card"><div class="kv"><span>From</span><span>${last4(CUST.acct)}</span></div><div class="kv"><span>Recipient account</span><span>${esc(f.acct)}</span></div><div class="kv"><span>Amount</span><span style="color:var(--acc2)">SAR ${sar(+f.amt)}</span></div><div class="kv"><span>Description</span><span>${esc(f.desc||'—')}</span></div></div>
+<button class="btn" id="cf">Confirm transfer</button><button class="btn ghost" id="cn">Cancel</button></main>`;
+if(S.view==='result'){const r=S.res;return `<main class="res gap"><div class="big-ic ${r.ok?'ok':'no'}">${ic(r.ok?'ok':'x',38)}</div>
+<h1>${r.ok?'Transfer successful':'Transfer failed'}</h1><p class="sub">${r.ok?'Your money is on its way to the recipient.':r.why}</p>
+<div class="card" style="text-align:left"><div class="kv"><span>Amount</span><span>SAR ${sar(+f.amt)}</span></div><div class="kv"><span>Recipient account</span><span>${esc(f.acct)}</span></div><div class="kv"><span>Status</span><span style="color:${r.ok?'var(--acc2)':'var(--red)'}">${r.ok?'Completed':'Failed'}</span></div>${r.ok?`<div class="kv"><span>New balance</span><span>SAR ${sar(S.bal)}</span></div>`:''}</div>
+<button class="btn" id="${r.ok?'dn':'rt'}">${r.ok?'Back to home':'Back to transfer form'}</button></main>`}
+return `<main class="gap"><h1>Transfer money</h1>
+<div class="card"><span class="sub">Available balance</span><div style="font-size:22px;font-weight:800;margin-top:4px">SAR ${sar(S.bal)}</div></div>
+<div><label for="ra">Recipient account number</label><input id="ra" class="inp ${e.acct?'bad':''}" value="${esc(f.acct)}" placeholder="SA00 0000 0000 0000 0000 0000" inputmode="text"><div class="err">${e.acct||''}</div></div>
+<div><label for="am">Amount (SAR)</label><input id="am" class="inp ${e.amt?'bad':''}" value="${esc(f.amt)}" placeholder="0.00" inputmode="decimal"><div class="err">${e.amt||''}</div></div>
+<div><label for="ds">Description (optional)</label><input id="ds" class="inp" value="${esc(f.desc)}" maxlength="40" placeholder="e.g. Rent"></div>
+<button class="btn" id="ct">Continue</button>
+<div class="hint">Demo recipients<br>SA03 8000 0000 6080 1016 7519 · Noura<br>SA55 8000 0000 1234 5678 9012 · Khalid<br>Any other valid SA account fails as “not found”.</div></main>`}
+
+function profile(){return `<main class="gap"><div style="text-align:center"><div class="av">FH</div><h1>${CUST.name}</h1><p class="sub">Customer ID ${CUST.id}</p></div>
+<div class="card"><div class="kv"><span>Full name</span><span>${CUST.name}</span></div><div class="kv"><span>Email</span><span>${CUST.email}</span></div><div class="kv"><span>Phone</span><span>${CUST.phone}</span></div><div class="kv"><span>Location</span><span>${CUST.city}</span></div><div class="kv"><span>Customer since</span><span>${CUST.since}</span></div></div>
+<button class="btn danger" id="lo">Log out</button></main>`}
+
+const V={home,accounts,transactions,transfer,profile};
+function render(){
+const app=$('#app');
+if(!S.logged){app.innerHTML=login();bindLogin();return}
+const key=['confirm','result'].includes(S.view)?'transfer':S.tab;
+app.innerHTML=V[key]()+`<nav aria-label="Main">${[['home','Home','home'],['accounts','Accounts','acc'],['transactions','Transactions','tx'],['transfer','Transfer','tr'],['profile','Profile','me']].map(([k,l,i])=>`<button data-nav="${k}" class="${S.tab===k?'on':''}">${ic(i,22)}${l}</button>`).join('')}</nav>`
++(S.modal?`<div class="modal"><div class="card gap"><h2 style="font-size:18px">Log out?</h2><p class="sub">You will end your session and return to the login screen.</p><button class="btn" id="yes">Confirm logout</button><button class="btn ghost" id="no">Cancel</button></div></div>`:'');
+bind();
+}
+function go(t){S.tab=t;S.view=t;if(t==='transfer'){S.errs={}}render()}
+function bindLogin(){
+const u=$('#u'),p=$('#p');
+$('#sp').onclick=e=>{const h=p.type==='password';p.type=h?'text':'password';e.target.textContent=h?'Hide':'Show'};
+const submit=()=>{
+if(!u.value.trim()||!p.value){S.lerr='Enter your username and password.'}
+else if(u.value.trim()!==CUST.user||p.value!==CUST.pass){S.lerr='The username or password is incorrect. Check them and try again.'}
+else{S.logged=true;S.lerr='';S.tab=S.view='home';render();return}
+const v=u.value;render();$('#u').value=v};
+$('#go').onclick=submit;
+[u,p].forEach(el=>el.onkeydown=e=>{if(e.key==='Enter')submit()});
+}
+function bind(){
+document.querySelectorAll('[data-nav]').forEach(b=>b.onclick=()=>go(b.dataset.nav));
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+const on=(id,fn)=>{const el=$('#'+id);if(el)el.onclick=fn};
+on('eye',()=>{S.show=!S.show;render()});
+on('lo',()=>{S.modal=true;render()});
+on('no',()=>{S.modal=false;render()});
+on('yes',()=>{S.modal=false;S.logged=false;S.f={acct:'',amt:'',desc:''};S.errs={};S.show=true;render()});
+on('bk',()=>{S.view='transfer';render()});
+on('cn',()=>{S.f={acct:'',amt:'',desc:''};S.errs={};go('home')});
+on('dn',()=>{S.f={acct:'',amt:'',desc:''};go('home')});
+on('rt',()=>{S.view='transfer';render()});
+on('ct',()=>{
+const f=S.f={acct:$('#ra').value.trim(),amt:$('#am').value.trim(),desc:$('#ds').value.trim()};
+const e={},acct=f.acct.replace(/\s/g,'').toUpperCase(),n=Number(f.amt);
+if(!f.acct)e.acct='Enter the recipient account number.';
+else if(!/^SA\d{22}$/.test(acct))e.acct='Enter a valid account number: SA followed by 22 digits.';
+else if(acct===CUST.acct.replace(/\s/g,''))e.acct='You can’t transfer to your own account.';
+if(!f.amt)e.amt='Enter the transfer amount.';
+else if(!isFinite(n)||n<=0||!/^\d+(\.\d{1,2})?$/.test(f.amt))e.amt='Enter a valid amount greater than 0, with up to 2 decimals.';
+else if(n>S.bal)e.amt='The amount is more than your available balance of SAR '+sar(S.bal)+'.';
+S.errs=e;
+if(Object.keys(e).length){render();return}
+f.acct=acct.replace(/(.{4})/g,'$1 ').trim();S.view='confirm';render()});
+on('cf',()=>{
+const f=S.f,key=f.acct.replace(/\s/g,''),n=+f.amt,name=KNOWN[key];
+if(!name){S.res={ok:false,why:'We couldn’t find this recipient account. Check the number and try again. Your balance was not changed.'}}
+else{S.bal=Math.round((S.bal-n)*100)/100;
+S.tx.unshift({d:'Transfer to '+name+(f.desc?' – '+f.desc:''),dt:'5 Nov 2026',a:n,t:'Debit',s:'Completed'});
+S.res={ok:true}}
+S.view='result';render()});
+}
+render();
+</script>
+</body>
+</html>
