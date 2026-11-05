@@ -6,6 +6,8 @@ Review update 2026-11-05: [#24](https://github.com/x7rf/CORAL/issues/24) correct
 
 Local P02A.2: [#26](https://github.com/x7rf/CORAL/issues/26) adds an explicit startup-mode boundary on a separate review branch. This builds on the accepted Java/Spring direction and retains no HTTP, database, provider, customer-data or deployment capability. Verification and PR evidence are recorded on the task issue; Phase 1 and P02 remain open.
 
+Local P02B.1: [#28](https://github.com/x7rf/CORAL/issues/28) defines a versioned in-memory operation envelope on a separate branch. [Its contract](architecture/OPERATION-CONTRACT.md) records what is validated and what still requires authenticated producers, durable storage and tenant authorization. No workflow, API or persistence is enabled. Phase 1 and P02 remain open.
+
 ## Completed and verified
 
 - PR #19 is merged into main at `22b9ecf3b0b279fb6bd6fb57f209d6739942eaf6`; Issue #1 is closed. Documentation foundation exists; SRS remains unchanged.

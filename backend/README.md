@@ -31,4 +31,4 @@ Version changes must update the parent/wrapper/CI pins together, rerun clean bui
 
 ## Next package
 
-Review the owner/architecture record and satisfy integration protection first. Complete P02A operational module/configuration conventions, then P02B schemas/migrations and tenant-isolation tests before exposing APIs. P02C supplies durable audit/delivery and service authentication. No security, identity or authorization policy is bypassed by this non-networked bootstrap.
+The local [versioned operation envelope](../docs/architecture/OPERATION-CONTRACT.md) adds a pure value contract in P02B.1. It does not transmit or store events. Review the owner/architecture record and satisfy integration protection before integration. Complete P02B tenant-safe records/migrations and protected artifact references before exposing APIs. P02C supplies durable audit/delivery and service authentication. No security, identity or authorization policy is bypassed by this non-networked bootstrap.
