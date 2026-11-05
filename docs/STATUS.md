@@ -1,6 +1,8 @@
 # CORAL development status
 
-Updated 2026-11-04. Current checkpoint: Phase 1 partial completion and the explicitly approved isolated P02A.1 local foundation. **Not an implemented or qualified SaaS MVP.**
+Updated 2026-11-05. Current checkpoint: Phase 1 partial completion; P02A.2 and P02B.1 implemented on draft branches; P02B.2 immutable registration prepared for review. **Not an implemented or qualified SaaS MVP.**
+
+P02B.2 [#30](https://github.com/x7rf/CORAL/issues/30) adds the [immutable registration contract](architecture/OPERATION-REGISTRATION.md) with fixed operation binding, replay classification and temporal/conflict rejection. [Validation](testing/P02B2-VALIDATION.md) records 15 Java tests and six baseline tests. It adds no storage, lifecycle execution or admission endpoint. PRs #25/#27/#29 remain drafts with successful CI and no human review; the new package stays stacked on #29. Task-head CI and draft PR links are maintained on #30.
 
 Review update 2026-11-05: [#24](https://github.com/x7rf/CORAL/issues/24) corrects mixed-scope traceability and focused presentation defects on an isolated branch. [Review evidence](testing/REVIEW-VALIDATION.md) records local results. The SRS remains byte-identical. This does not close #2–#6 or authorize integration.
 
@@ -33,6 +35,6 @@ Local P02B.1: [#28](https://github.com/x7rf/CORAL/issues/28) defines a versioned
 
 ## Next task
 
-Review #21 and the Phase 1 records while the owner establishes repository protection. Then finish remaining P02A module/configuration conventions and P02B tenant-safe persistence/migrations before exposing product APIs or wiring the existing frontend. Preserve the roadmap dependency order. Human approval is required before merge and separately before production deployment.
+Review the stacked packages and Phase 1 records while the owner establishes repository protection. Next implement a focused local operation storage contract with atomic registration, tenant-scoped lookups/conflict tests and immutable evidence, using synthetic fixtures only. Qualify persistence separately before activation. Authenticated producers and server-derived tenant authorization must precede any admission endpoint; durable delivery/retries depend on those boundaries and authoritative storage. Preserve the roadmap dependency order. Human approval is required before merge and separately before production deployment.
 
 Usage percentages remain estimates; no measured allowance is available. The task is bounded to a local package with a stable handoff; no claim that a five-hour budget has been measured.

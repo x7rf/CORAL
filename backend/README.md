@@ -31,4 +31,6 @@ Version changes must update the parent/wrapper/CI pins together, rerun clean bui
 
 ## Next package
 
+P02B.2 adds [immutable operation registration](../docs/architecture/OPERATION-REGISTRATION.md) and delivery-consistency checks without storage or execution. Next establish the local atomic storage contract before authenticated admission and durable delivery. See its clause-level limits and [test evidence](../docs/testing/P02B2-VALIDATION.md).
+
 The local [versioned operation envelope](../docs/architecture/OPERATION-CONTRACT.md) adds a pure value contract in P02B.1. It does not transmit or store events. Review the owner/architecture record and satisfy integration protection before integration. Complete P02B tenant-safe records/migrations and protected artifact references before exposing APIs. P02C supplies durable audit/delivery and service authentication. No security, identity or authorization policy is bypassed by this non-networked bootstrap.
