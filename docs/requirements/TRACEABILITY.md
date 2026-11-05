@@ -6,6 +6,8 @@ Source: [unchanged SRS](Coral-SRS-v1.0.md). One row for each of 273 IDs, includi
 
 P02B.2 adds [partial clause evidence for immutable operation registration](../architecture/OPERATION-REGISTRATION.md#clause-traceability), tracked in [#30](https://github.com/x7rf/CORAL/issues/30). Full-row statuses below remain incomplete; no persisted/authorized operation or complete requirement is claimed.
 
+P02B.3 [local atomic storage evidence](../testing/P02B3-VALIDATION.md) under [#32](https://github.com/x7rf/CORAL/issues/32) adds concurrency/scoped-lookup tests only; no full requirement is accepted.
+
 The primary phase/issue owns delivery coordination; cross-cutting work and final integration remain required. Future-only rows link an architecture tracking issue, not an authorization to implement future features. Mixed current/future clauses must be assessed separately: supervised approval, the adapter conformance fixture, basic prioritization honesty, and accurate cloud-inference claims remain current obligations even where adjacent capabilities are future. COR-APR-008, COR-ADP-009, COR-VIN-025, COR-GOV-003 and COR-UX-009 are examples. P14 consolidates evidence for all applicable clauses.
 
 For every task, expand each referenced requirement into its enumerated clause checks and link test/run/commit evidence. Never mark an entire row passed from a partial clause. Add implementation PR and evidence links only after actual changes/tests. [Acceptance plan](../testing/ACCEPTANCE.md) provides all 48 groups.
