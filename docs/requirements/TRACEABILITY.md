@@ -4,7 +4,7 @@
 
 Source: [unchanged SRS](Coral-SRS-v1.0.md). One row for each of 273 IDs, including the 11 PERF targets. Scope and CAT families are transcribed from SRS section 3.1 with individual bracket overrides. Short CAT numbers inherit the CAT prefix. Family acceptance groups are deliberately broad and do not imply every group is exercised in the primary phase.
 
-The primary phase/issue owns delivery coordination; cross-cutting work and final integration remain required. Future-only rows link an architecture tracking issue, not an authorization to implement future features. Mixed A/F or M/F clauses must be assessed separately: an architecture fixture cannot establish a real second adapter, and theme readiness cannot establish delivered light theme. COR-APR-008, COR-VIN-008 and COR-UX-009 are examples. P14 consolidates evidence for all applicable clauses.
+The primary phase/issue owns delivery coordination; cross-cutting work and final integration remain required. Future-only rows link an architecture tracking issue, not an authorization to implement future features. Mixed current/future clauses must be assessed separately: supervised approval, the adapter conformance fixture, basic prioritization honesty, and accurate cloud-inference claims remain current obligations even where adjacent capabilities are future. COR-APR-008, COR-ADP-009, COR-VIN-025, COR-GOV-003 and COR-UX-009 are examples. P14 consolidates evidence for all applicable clauses.
 
 For every task, expand each referenced requirement into its enumerated clause checks and link test/run/commit evidence. Never mark an entire row passed from a partial clause. Add implementation PR and evidence links only after actual changes/tests. [Acceptance plan](../testing/ACCEPTANCE.md) provides all 48 groups.
 
@@ -21,7 +21,7 @@ For every task, expand each referenced requirement into its enumerated clause ch
 | COR-ADP-006 | A/P0 | P05 | [#9](https://github.com/x7rf/CORAL/issues/9) | CAT-18, 22, 23, 28, 29 | Not implemented | — |
 | COR-ADP-007 | A/P0 | P05 | [#9](https://github.com/x7rf/CORAL/issues/9) | CAT-18, 22, 23, 28, 29 | Not implemented | — |
 | COR-ADP-008 | A/P0 | P05 | [#9](https://github.com/x7rf/CORAL/issues/9) | CAT-18, 22, 23, 28, 29 | Not implemented | — |
-| COR-ADP-009 | F/P2 | Future delivery; architecture review P01 | [#9](https://github.com/x7rf/CORAL/issues/9) | CAT-18, 22, 23, 28, 29 | Future per SRS; not implemented | — |
+| COR-ADP-009 | A/P0; additional adapters F/P2 | P05 | [#9](https://github.com/x7rf/CORAL/issues/9) | CAT-18, 22, 23, 28, 29 | Not implemented | — |
 | COR-ADP-010 | A/P0 | P05 | [#9](https://github.com/x7rf/CORAL/issues/9) | CAT-18, 22, 23, 28, 29 | Not implemented | — |
 | COR-AI-001 | M/P0 | P09 | [#13](https://github.com/x7rf/CORAL/issues/13) | CAT-12, 24 | Not implemented | — |
 | COR-AI-002 | M/P0 | P09 | [#13](https://github.com/x7rf/CORAL/issues/13) | CAT-12, 24 | Not implemented | — |
@@ -37,7 +37,7 @@ For every task, expand each referenced requirement into its enumerated clause ch
 | COR-APR-005 | M/P0 | P04 | [#8](https://github.com/x7rf/CORAL/issues/8) | CAT-10–16, 20 | Not implemented | — |
 | COR-APR-006 | M/P0 | P04 | [#8](https://github.com/x7rf/CORAL/issues/8) | CAT-10–16, 20 | Not implemented | — |
 | COR-APR-007 | M/P0 | P04 | [#8](https://github.com/x7rf/CORAL/issues/8) | CAT-10–16, 20 | Not implemented | — |
-| COR-APR-008 | F/P2 | Future delivery; architecture review P01 | [#8](https://github.com/x7rf/CORAL/issues/8) | CAT-10–16, 20 | Future per SRS; not implemented | — |
+| COR-APR-008 | M/P0; automatic low-risk mode F/P2 | P04 | [#8](https://github.com/x7rf/CORAL/issues/8) | CAT-10–16, 20 | Not implemented | — |
 | COR-ARC-001 | A/P0 | P02 | [#6](https://github.com/x7rf/CORAL/issues/6) | CAT-18, 22, 23, 28, 29 | Not implemented | — |
 | COR-ARC-002 | A/P0 | P02 | [#6](https://github.com/x7rf/CORAL/issues/6) | CAT-18, 22, 23, 28, 29 | Not implemented | — |
 | COR-ARC-003 | A/P0 | P02 | [#6](https://github.com/x7rf/CORAL/issues/6) | CAT-18, 22, 23, 28, 29 | Not implemented | — |
@@ -72,7 +72,7 @@ For every task, expand each referenced requirement into its enumerated clause ch
 | COR-EXE-005 | M/P0 | P05 | [#9](https://github.com/x7rf/CORAL/issues/9) | CAT-03, 17, 20, 24, 25 | Not implemented | — |
 | COR-GOV-001 | M/P0 | P13 | [#17](https://github.com/x7rf/CORAL/issues/17) | CAT-03, 17, 20, 24, 25 | Not implemented | — |
 | COR-GOV-002 | M/P0 | P13 | [#17](https://github.com/x7rf/CORAL/issues/17) | CAT-03, 17, 20, 24, 25 | Not implemented | — |
-| COR-GOV-003 | F/P2 | Future delivery; architecture review P01 | [#17](https://github.com/x7rf/CORAL/issues/17) | CAT-03, 17, 20, 24, 25 | Future per SRS; not implemented | — |
+| COR-GOV-003 | M/P0 cloud-inference claim; private connectors F/P2 | P13 | [#17](https://github.com/x7rf/CORAL/issues/17) | CAT-03, 17, 20, 24, 25 | Not implemented | — |
 | COR-IAM-001 | M/P0 | P03 | [#7](https://github.com/x7rf/CORAL/issues/7) | CAT-02, 03, 04 | Not implemented | — |
 | COR-IAM-002 | M/P0 | P03 | [#7](https://github.com/x7rf/CORAL/issues/7) | CAT-02, 03, 04 | Not implemented | — |
 | COR-IAM-003 | M/P0 | P03 | [#7](https://github.com/x7rf/CORAL/issues/7) | CAT-02, 03, 04 | Not implemented | — |
@@ -255,7 +255,7 @@ For every task, expand each referenced requirement into its enumerated clause ch
 | COR-VIN-022 | M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0 | P08 | [#12](https://github.com/x7rf/CORAL/issues/12) | CAT-31–48, 08, 10, 14–20, 25, 27 | Not implemented | — |
 | COR-VIN-023 | C/P1 | P08 | [#12](https://github.com/x7rf/CORAL/issues/12) | CAT-31–48, 08, 10, 14–20, 25, 27 | Not implemented | — |
 | COR-VIN-024 | M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0 | P08 | [#12](https://github.com/x7rf/CORAL/issues/12) | CAT-31–48, 08, 10, 14–20, 25, 27 | Not implemented | — |
-| COR-VIN-025 | F/P2 | Future delivery; architecture review P01 | [#12](https://github.com/x7rf/CORAL/issues/12) | CAT-31–48, 08, 10, 14–20, 25, 27 | Future per SRS; not implemented | — |
+| COR-VIN-025 | M/P1 basic-input honesty; advanced prioritization F/P2 | P08 | [#12](https://github.com/x7rf/CORAL/issues/12) | CAT-31–48, 08, 10, 14–20, 25, 27 | Not implemented | — |
 | COR-VIN-026 | M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0 | P08 | [#12](https://github.com/x7rf/CORAL/issues/12) | CAT-31–48, 08, 10, 14–20, 25, 27 | Not implemented | — |
 | COR-VIN-027 | M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0 | P08 | [#12](https://github.com/x7rf/CORAL/issues/12) | CAT-31–48, 08, 10, 14–20, 25, 27 | Not implemented | — |
 | COR-VIN-028 | M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0 | P09 | [#13](https://github.com/x7rf/CORAL/issues/13) | CAT-31–48, 08, 10, 14–20, 25, 27 | Not implemented | — |

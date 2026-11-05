@@ -4,7 +4,7 @@ on:
   push:
     branches: ["feat/**", "fix/**", "test/**", "docs/**"]
   pull_request:
-    branches: [main, feat/presentation-ui]
+    branches: ["**"]
 
 permissions:
   contents: read

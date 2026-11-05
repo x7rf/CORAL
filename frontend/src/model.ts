@@ -159,3 +159,21 @@ export function filterIncidents(query: string, severity: string) {
         .includes(query.toLowerCase()),
   );
 }
+
+export function visibleIncidents(
+  query: string,
+  severity: string,
+  environment: string,
+  currentProjects: Project[],
+  currentStatus: string,
+  attentionOnly = false,
+) {
+  return filterIncidents(query, severity).filter((incident) => {
+    const status = incident.id === "INC-1042" ? currentStatus : incident.status;
+    return (
+      (environment === "All environments" ||
+        currentProjects.find((project) => project.name === incident.project)?.env === environment) &&
+      (!attentionOnly || status !== "Resolved")
+    );
+  });
+}
