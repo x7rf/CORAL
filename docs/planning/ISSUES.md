@@ -1,10 +1,10 @@
 # Initial issue dependency index
 
-All issues are open. #1 is in review on submission; others are pending or blocked by review, decisions, dependencies, and implementation authorization. These are explicit Markdown dependency links, not a claim that GitHub native dependency relationships, labels, milestones or Projects were configured.
+Issue #1 is closed after PR #19 merged. Issues #2–#6, #20–#21 and #24 remain open at this review; later phase issues are pending or blocked by decisions and dependencies. These are explicit Markdown dependency links, not a claim that GitHub native dependency relationships, labels, milestones or Projects were configured.
 
 | Issue | Work | Depends on | State |
 |---|---|---|---|
-| [#1](https://github.com/x7rf/CORAL/issues/1) | Documentation foundation review | None | Awaiting PR review |
+| [#1](https://github.com/x7rf/CORAL/issues/1) | Documentation foundation review | None | Closed; PR #19 merged |
 | [#2](https://github.com/x7rf/CORAL/issues/2) | [P01 task] Review proposed SRS scope and requirement ownership | [#1](https://github.com/x7rf/CORAL/issues/1) | Pending / blocked |
 | [#3](https://github.com/x7rf/CORAL/issues/3) | [P01 task] Qualify compatibility, integration and safety decisions | [#1](https://github.com/x7rf/CORAL/issues/1), [#2](https://github.com/x7rf/CORAL/issues/2) | Pending / blocked |
 | [#4](https://github.com/x7rf/CORAL/issues/4) | [P01 task] Review GitHub protection, reviewer and delivery configuration | [#1](https://github.com/x7rf/CORAL/issues/1) | Pending / blocked |
