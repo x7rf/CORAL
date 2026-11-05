@@ -1,5 +1,7 @@
 # CORAL development status
 
+Latest package: P02B.3 [#32](https://github.com/x7rf/CORAL/issues/32) implements package-private local atomic storage using synthetic fixtures, stacked on draft #31. [Evidence and limitations](testing/P02B3-VALIDATION.md): 25 Java tests and six baseline tests pass locally; final-head CI/PR links are on #32. No storage bean or admission endpoint is activated. Next establish authenticated producer/tenant-authorization boundaries before any application wiring; durable persistence and delivery remain separate. Integration remains deferred.
+
 Updated 2026-11-05. Current checkpoint: Phase 1 partial completion; P02A.2 and P02B.1 implemented on draft branches; P02B.2 immutable registration prepared for review. **Not an implemented or qualified SaaS MVP.**
 
 P02B.2 [#30](https://github.com/x7rf/CORAL/issues/30) adds the [immutable registration contract](architecture/OPERATION-REGISTRATION.md) with fixed operation binding, replay classification and temporal/conflict rejection. [Validation](testing/P02B2-VALIDATION.md) records 15 Java tests and six baseline tests. It adds no storage, lifecycle execution or admission endpoint. PRs #25/#27/#29 remain drafts with successful CI and no human review; the new package stays stacked on #29. Task-head CI and draft PR links are maintained on #30.
@@ -35,6 +37,6 @@ Local P02B.1: [#28](https://github.com/x7rf/CORAL/issues/28) defines a versioned
 
 ## Next task
 
-Review the stacked packages and Phase 1 records while the owner establishes repository protection. Next implement a focused local operation storage contract with atomic registration, tenant-scoped lookups/conflict tests and immutable evidence, using synthetic fixtures only. Qualify persistence separately before activation. Authenticated producers and server-derived tenant authorization must precede any admission endpoint; durable delivery/retries depend on those boundaries and authoritative storage. Preserve the roadmap dependency order. Human approval is required before merge and separately before production deployment.
+Review the stacked packages and Phase 1 records while the owner establishes repository protection. P02B.3 now supplies the local atomic storage fixture; authenticated producers and server-derived tenant authorization must precede any admission endpoint. Qualify persistence separately before activation; durable delivery/retries depend on these boundaries and authoritative storage. Preserve the roadmap dependency order. Human approval is required before merge and separately before production deployment.
 
 Usage percentages remain estimates; no measured allowance is available. The task is bounded to a local package with a stable handoff; no claim that a five-hour budget has been measured.
