@@ -50,6 +50,15 @@ class BaselineGuardTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Scope/phase drift"):
             validate(self.root)
 
+    def test_coordinated_future_relabel_cannot_hide_current_approval_gate(self):
+        trace = self.docs / "TRACEABILITY.md"
+        original = trace.read_text()
+        line = next(line for line in original.splitlines() if line.startswith("| COR-APR-008 |"))
+        trace.write_text(original.replace(line, line.replace("M/P0; automatic low-risk mode F/P2", "F/P2")))
+        self.change_owner_rows(lambda rows: next(row for row in rows if row["requirement"] == "COR-APR-008").update(srs_scope="F/P2"))
+        with self.assertRaisesRegex(ValueError, "misclassified as future"):
+            validate(self.root)
+
 
 if __name__ == "__main__":
     unittest.main()

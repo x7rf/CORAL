@@ -10,7 +10,7 @@ COR-ADP-005,A/P0,P05,x7rf,Retain all SRS clauses,Pending clause evidence
 COR-ADP-006,A/P0,P05,x7rf,Retain all SRS clauses,Pending clause evidence
 COR-ADP-007,A/P0,P05,x7rf,Retain all SRS clauses,Pending clause evidence
 COR-ADP-008,A/P0,P05,x7rf,Retain all SRS clauses,Pending clause evidence
-COR-ADP-009,F/P2,Future delivery; architecture review P01,x7rf,Future; embedded MVP/architecture clauses retained,Pending clause evidence
+COR-ADP-009,A/P0; additional adapters F/P2,P05,x7rf,Retain current clause; later extension remains F/P2,Pending clause evidence
 COR-ADP-010,A/P0,P05,x7rf,Retain all SRS clauses,Pending clause evidence
 COR-AI-001,M/P0,P09,x7rf,Retain all SRS clauses,Pending clause evidence
 COR-AI-002,M/P0,P09,x7rf,Retain all SRS clauses,Pending clause evidence
@@ -26,7 +26,7 @@ COR-APR-004,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
 COR-APR-005,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
 COR-APR-006,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
 COR-APR-007,M/P0,P04,x7rf,Retain all SRS clauses,Pending clause evidence
-COR-APR-008,F/P2,Future delivery; architecture review P01,x7rf,Future; embedded MVP/architecture clauses retained,Pending clause evidence
+COR-APR-008,M/P0; automatic low-risk mode F/P2,P04,x7rf,Retain current clause; later extension remains F/P2,Pending clause evidence
 COR-ARC-001,A/P0,P02,x7rf,Retain all SRS clauses,Pending clause evidence
 COR-ARC-002,A/P0,P02,x7rf,Retain all SRS clauses,Pending clause evidence
 COR-ARC-003,A/P0,P02,x7rf,Retain all SRS clauses,Pending clause evidence
@@ -61,7 +61,7 @@ COR-EXE-004,M/P0,P05,x7rf,Retain all SRS clauses,Pending clause evidence
 COR-EXE-005,M/P0,P05,x7rf,Retain all SRS clauses,Pending clause evidence
 COR-GOV-001,M/P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
 COR-GOV-002,M/P0,P13,x7rf,Retain all SRS clauses,Pending clause evidence
-COR-GOV-003,F/P2,Future delivery; architecture review P01,x7rf,Future; embedded MVP/architecture clauses retained,Pending clause evidence
+COR-GOV-003,M/P0 cloud-inference claim; private connectors F/P2,P13,x7rf,Retain current clause; later extension remains F/P2,Pending clause evidence
 COR-IAM-001,M/P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
 COR-IAM-002,M/P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
 COR-IAM-003,M/P0,P03,x7rf,Retain all SRS clauses,Pending clause evidence
@@ -244,7 +244,7 @@ COR-VIN-021,"M/P1 except explicitly marked A/C/F requirements; isolation, approv
 COR-VIN-022,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
 COR-VIN-023,C/P1,P08,x7rf,Retain all SRS clauses,Pending clause evidence
 COR-VIN-024,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
-COR-VIN-025,F/P2,Future delivery; architecture review P01,x7rf,Future; embedded MVP/architecture clauses retained,Pending clause evidence
+COR-VIN-025,M/P1 basic-input honesty; advanced prioritization F/P2,P08,x7rf,Retain current clause; later extension remains F/P2,Pending clause evidence
 COR-VIN-026,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
 COR-VIN-027,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P08,x7rf,Retain all SRS clauses,Pending clause evidence
 COR-VIN-028,"M/P1 except explicitly marked A/C/F requirements; isolation, approval and evidence gates P0",P09,x7rf,Retain all SRS clauses,Pending clause evidence

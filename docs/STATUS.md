@@ -2,6 +2,8 @@
 
 Updated 2026-11-04. Current checkpoint: Phase 1 partial completion and the explicitly approved isolated P02A.1 local foundation. **Not an implemented or qualified SaaS MVP.**
 
+Review update 2026-11-05: [#24](https://github.com/x7rf/CORAL/issues/24) corrects mixed-scope traceability and focused presentation defects on an isolated branch. [Review evidence](testing/REVIEW-VALIDATION.md) records local results. The SRS remains byte-identical. This does not close #2–#6 or authorize integration.
+
 ## Completed and verified
 
 - PR #19 is merged into main at `22b9ecf3b0b279fb6bd6fb57f209d6739942eaf6`; Issue #1 is closed. Documentation foundation exists; SRS remains unchanged.

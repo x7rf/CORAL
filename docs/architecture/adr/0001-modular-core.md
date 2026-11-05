@@ -10,7 +10,7 @@ The SRS requires independent responsibility and hostile-code boundaries but reje
 
 ## Decision
 
-Use a modular Java/Spring core with separate workflow, AI, untrusted execution and privileged deployment boundaries. Use Python for specialized AI, PostgreSQL and controlled object storage. Initial contracts are customer-language-independent.
+Use a modular Java/Spring core with separate workflow, AI, untrusted execution and privileged deployment boundaries. Python remains the SRS direction for specialized AI and PostgreSQL is the approved later persistence direction. Controlled object storage is proposed for future protected artifacts; its provider and processing policy are not selected. Initial contracts are customer-language-independent.
 
 ## Alternatives considered
 

@@ -35,7 +35,7 @@ import {
   stages,
   initialFlow,
   transition,
-  filterIncidents,
+  visibleIncidents,
   type Action,
   type Project,
 } from "./model";
@@ -162,6 +162,9 @@ export default function App() {
   const visible = items.filter(
     (p) => env === "All environments" || p.env === env,
   );
+  const approvalPending =
+    [2, 5].includes(flow.stage) &&
+    !["Rejected", "Changes requested"].includes(flow.status);
   const publicPage = ["home", "signin", "privacy", "terms", "support"].includes(
     page,
   );
@@ -181,17 +184,7 @@ export default function App() {
           </tr>
         </thead>
         <tbody>
-          {filterIncidents(query, severity)
-            .filter(
-              (i) =>
-                !small ||
-                (i.id === "INC-1042" ? flow.status : i.status) !== "Resolved",
-            )
-            .filter(
-              (i) =>
-                env === "All environments" ||
-                items.find((p) => p.name === i.project)?.env === env,
-            )
+          {visibleIncidents(query, severity, env, items, flow.status, small)
             .map((i) => (
               <tr key={i.id}>
                 <td>
@@ -224,7 +217,7 @@ export default function App() {
             ))}
         </tbody>
       </table>
-      {filterIncidents(query, severity).length === 0 && <Empty />}
+      {visibleIncidents(query, severity, env, items, flow.status, small).length === 0 && <Empty />}
     </div>
   );
   const controls = (
@@ -514,10 +507,7 @@ export default function App() {
           <Metric
             label="Pending approvals"
             value={
-              [2, 5].includes(flow.stage) &&
-              !["Rejected", "Changes requested"].includes(flow.status)
-                ? "01"
-                : "00"
+              approvalPending ? "01" : "00"
             }
             note="Engineer authority stays in your hands"
           />
@@ -1609,7 +1599,7 @@ export default function App() {
                 >
                   <Icon size={18} />
                   {title}
-                  {id === "approvals" && [2, 5].includes(flow.stage) && (
+                  {id === "approvals" && approvalPending && (
                     <span className="nav-count">1</span>
                   )}
                 </button>

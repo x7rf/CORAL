@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { initialFlow, transition, filterIncidents } from "./model";
+import { initialFlow, transition, filterIncidents, visibleIncidents, projects } from "./model";
 describe("supervised presentation scenario", () => {
   it("cannot skip plan approval or validation", () => {
     expect(transition(initialFlow, "generate")).toEqual(initialFlow);
@@ -41,5 +41,10 @@ describe("supervised presentation scenario", () => {
     expect(filterIncidents("atlas", "Critical")).toHaveLength(1);
     expect(filterIncidents("atlas", "High")).toHaveLength(0);
     expect(filterIncidents("missing", "All severities")).toHaveLength(0);
+  });
+  it("uses environment and current status for the visible incident set", () => {
+    expect(visibleIncidents("", "All severities", "Staging", projects, initialFlow.status)).toHaveLength(1);
+    expect(visibleIncidents("", "All severities", "Production", projects, "Resolved", true)).toHaveLength(0);
+    expect(visibleIncidents("atlas", "Critical", "Staging", projects, initialFlow.status)).toHaveLength(0);
   });
 });

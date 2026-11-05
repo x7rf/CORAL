@@ -1,8 +1,8 @@
-import { useEffect, useRef, type ReactNode } from "react";
+import { useEffect, useId, useRef, type ReactNode } from "react";
 import { X, ArrowUpRight, ShieldCheck } from "lucide-react";
 export function Badge({ children }: { children: ReactNode }) {
   const s = String(children).toLowerCase();
-  const tone = /critical|reject|failed/.test(s)
+  const tone = /critical|reject|failed|unhealthy/.test(s)
     ? "red"
     : /healthy|passed|resolved|approved|current/.test(s)
       ? "green"
@@ -86,6 +86,7 @@ export function Modal({
   close: () => void;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
+  const titleId = useId();
   useEffect(() => {
     const d = ref.current;
     d?.showModal();
@@ -94,13 +95,14 @@ export function Modal({
   return (
     <dialog
       ref={ref}
+      aria-labelledby={titleId}
       onCancel={(e) => {
         e.preventDefault();
         close();
       }}
     >
       <div className="panel-head">
-        <h2>{title}</h2>
+        <h2 id={titleId}>{title}</h2>
         <button
           aria-label="Close dialog"
           className="icon-button"
@@ -113,11 +115,15 @@ export function Modal({
     </dialog>
   );
 }
-export function Chart({ compact = false }: { compact?: boolean }) {
-  const values = [
+export const chartValues = [
     34, 29, 37, 31, 38, 36, 29, 35, 33, 41, 34, 37, 31, 39, 32, 38, 34, 43, 38,
     54, 80, 65, 49, 39, 34, 32, 36, 30, 32, 31,
-  ];
+];
+export const chartPoint = (value: number, index: number): [number, number] => [
+  35 + (index * 650) / (chartValues.length - 1),
+  155 - value * 1.2,
+];
+export function Chart({ compact = false }: { compact?: boolean }) {
   return (
     <div className="chart">
       <div className="chart-legend">
@@ -129,7 +135,7 @@ export function Chart({ compact = false }: { compact?: boolean }) {
       <svg
         viewBox="0 0 700 170"
         role="img"
-        aria-label="Sample p95 response time, rising to 320 milliseconds at 09:42 then returning to 128 milliseconds"
+        aria-label="Sample p95 response time, rising to 320 milliseconds at 09:20 then returning to 124 milliseconds at 09:56"
       >
         <defs>
           <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
@@ -153,12 +159,12 @@ export function Chart({ compact = false }: { compact?: boolean }) {
           </g>
         ))}
         <path
-          d={`M35,150 ${values.map((v, i) => `L${35 + i * 22.5},${150 - v * 1.3}`).join(" ")} L687,150 Z`}
+          d={`M35,155 ${chartValues.map((v, i) => `L${chartPoint(v, i).join(",")}`).join(" ")} L685,155 Z`}
           fill="url(#fill)"
         />
         <polyline
-          points={values
-            .map((v, i) => `${35 + i * 22.5},${150 - v * 1.3}`)
+          points={chartValues
+            .map((v, i) => chartPoint(v, i).join(","))
             .join(" ")}
           fill="none"
           stroke="#13B8A6"
@@ -167,15 +173,15 @@ export function Chart({ compact = false }: { compact?: boolean }) {
         {!compact && (
           <>
             <line
-              x1="485"
-              x2="485"
+              x1="607"
+              x2="607"
               y1="20"
-              y2="150"
+              y2="155"
               stroke="#F59E0B"
               strokeDasharray="4 4"
             />
-            <text x="415" y="15" fill="#F59E0B" fontSize="10">
-              Incident detected
+            <text x="530" y="15" fill="#F59E0B" fontSize="10">
+              Incident recorded · 09:42
             </text>
           </>
         )}
@@ -185,13 +191,13 @@ export function Chart({ compact = false }: { compact?: boolean }) {
         <span>08:30</span>
         <span>09:00</span>
         <span>09:30</span>
-        <span>10:00</span>
+        <span>09:56</span>
       </div>
       <details>
         <summary>View chart data</summary>
         <p>
           30 sample observations, four minutes apart. Values in ms:{" "}
-          {values.map((v) => v * 4).join(", ")}.
+          {chartValues.map((v) => v * 4).join(", ")}.
         </p>
       </details>
     </div>
