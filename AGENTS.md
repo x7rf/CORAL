@@ -2,7 +2,7 @@
 
 ## Current authorization
 
-Documentation-only foundation work is authorized. Do not write application code, implement runtime/CI/deployment infrastructure, edit the imported SRS, merge a PR, or deploy until the user explicitly authorizes the corresponding next step. Later explicit user instructions take precedence; record changed authorization in docs/STATUS.md. Do not infer implementation approval from issue creation or a planning PR.
+The user explicitly authorized the UI-first presentation milestone on 4 November 2026. Frontend implementation, local fixtures, tests, documentation, branch commits and a review PR are authorized. Preserve the SRS unchanged. Do not begin backend, AI, persistence, production integration or deployment work. Stop after the UI delivery report and wait for the user's next priority. The UI instruction supersedes the earlier documentation-only restriction; see docs/planning/UI-MILESTONE.md and docs/STATUS.md.
 
 ## Read before work
 
@@ -26,4 +26,4 @@ Use roadmap packages as estimates, not guaranteed quota measurements. Account fo
 
 ## Reporting
 
-Maintain docs/STATUS.md and issue states with completed/in-progress/pending/blocked/failed, actual tests, open PRs, unresolved decisions and MVP readiness. Keep design, implemented, verified and released distinct. Continue independent authorized tasks when one dependency is blocked. Stop after submitting this documentation PR and wait for human review.
+Maintain docs/STATUS.md and issue states with completed/in-progress/pending/blocked/failed, actual tests, open PRs, unresolved decisions and MVP readiness. Keep design, implemented, verified and released distinct. Continue independent authorized tasks when one dependency is blocked. Stop after submitting the presentation UI delivery report; await the next development priority.

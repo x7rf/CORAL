@@ -1,6 +1,8 @@
 # Development guidelines
 
-Current authorization is documentation-only. Start with [agent instructions](AGENTS.md), [documentation index](docs/README.md) and [status](docs/STATUS.md). No build tools or application test commands exist yet.
+Current authorization is the frontend-only presentation milestone. Start with [agent instructions](AGENTS.md), [status](docs/STATUS.md) and [UI milestone](docs/planning/UI-MILESTONE.md). Backend and integration implementation remain deferred.
+
+From `frontend/`, run `npm ci`, `npm run dev`, `npm run build`, `npm run lint` and `npm test`. Use Node 22.13+ or Node 24+; Node 24.21.0 was verified. See [frontend README](frontend/README.md) for production-preview rehearsal. Do not treat mock UI check results as executed engineering tests.
 
 ## Branch and issue workflow
 
@@ -16,7 +18,7 @@ Changes to common contracts/migrations require backward-compatibility and rollou
 
 ## Documentation validation
 
-For this foundation, compare imported SRS bytes/SHA-256 against the supplied original; count 273 unique requirement definitions (including 11 PERF targets); verify each appears once in the matrix; verify CAT-01–48 and DEC-01–15 coverage; validate local Markdown file links, template front matter, 14 phases/49 packages and budgets below 95%; inspect the remote tree for documentation-only additions and unchanged README/SRS blobs. Product tests are not applicable and must not be claimed run.
+For this foundation, compare imported SRS bytes/SHA-256 against the supplied original; count 273 unique requirement definitions (including 11 PERF targets); verify each appears once in the matrix; verify CAT-01–48 and DEC-01–15 coverage; validate local Markdown file links, template front matter, 14 phases/49 packages and budgets below 95%; inspect the remote tree for documentation-only additions and unchanged README/SRS blobs. Those foundation checks remain historical. Current frontend checks and limitations are recorded in [UI validation](docs/testing/UI-VALIDATION.md).
 
 ## Secrets and vulnerability reporting
 
